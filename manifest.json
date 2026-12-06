@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "2202beae1ebb1a0e70802130ff975795587713a0",
+    "version": "232289b2a69def01d01aebb368d5421c2bc25756",
     "boards": [
         "Verified",
         "Server",
@@ -49,7 +49,7 @@
         "Verified/c12m2_traintunnel.cfg": "534c7c5f162d0ef7458a7ae4858cb6cdb37070fa",
         "Verified/c12m3_bridge.cfg": "867fbce977e2cc504cd7d476895fd1f2a2f4b0eb",
         "Verified/c12m5_cornfield.cfg": "fce5cd49008617d878174f8df35a252d7428136c",
-        "Verified/c13m3_memorialbridge.cfg": "051697b0bc780ade50c3b9e3a655a3a4d4b8571a",
+        "Verified/c13m3_memorialbridge.cfg": "513d42adcbc0a2c2221aa53554cd52b61841daac",
         "Verified/c13m4_cutthroatcreek.cfg": "180400f4395b96757c92fed1b52ab47f24e5b94e",
         "Verified/c14m1_junkyard.cfg": "c9b785b1e34230239f812068707d08d17012701d",
         "Verified/c14m2_lighthouse.cfg": "c7021f9fa8b74dde101524b2e601ab9734fe2a37",
@@ -92,7 +92,7 @@
         "Server/c12m2_traintunnel.cfg": "34cf8698ac323fd9ee27ae3551adac3e7f0ceb61",
         "Server/c12m3_bridge.cfg": "8afcc0aeddf494a9c69e48186f11fb9083b90dd0",
         "Server/c12m5_cornfield.cfg": "80ed6abf52fc15e5d7dc946f34d7cbeafb401401",
-        "Server/c13m3_memorialbridge.cfg": "55b325c1dd94dc07496d8fd92d839eb1f533a488",
+        "Server/c13m3_memorialbridge.cfg": "c47ea1f468c39486e040d89d94f8a58fd3047f5c",
         "Server/c13m4_cutthroatcreek.cfg": "c5f33c0d66ea86be76029550aa773ce8e3d63591",
         "Server/c14m1_junkyard.cfg": "e72e665b0468d1e5626aac7d3061b0f871d6b1d2",
         "Server/c14m2_lighthouse.cfg": "bcc3f1709d10fe6525c4957fd6d8363a2893df54",
