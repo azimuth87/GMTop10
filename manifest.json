@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "64a68da99a3ea7bfedfe8e06b549d705813ef892",
+    "version": "e2946aeafd19b22afc829cb098fa9231832e2d55",
     "boards": [
         "Verified",
         "Server",
@@ -11,7 +11,7 @@
     ],
     "files": {
         "Verified/c1m2_streets.cfg": "ad880f700f7ac48c1a476fffdd1d82b04d21f090",
-        "Verified/c1m4_atrium.cfg": "8fd6351e33474616d83fbbe532a4500d1f6062d0",
+        "Verified/c1m4_atrium.cfg": "159bb9716306e2fa95265b744775742f4a5aa083",
         "Verified/c6m1_riverbank.cfg": "1985aa2778fce947ac62ca2a1ceee16000150968",
         "Verified/c6m2_bedlam.cfg": "74f1f71d16ab1d44f80b8cd56486b0ebf9cfae26",
         "Verified/c6m3_port.cfg": "d7be9e829acc6f9e576457dd26b47b0bec1ec9d7",
@@ -54,7 +54,7 @@
         "Verified/c14m1_junkyard.cfg": "348b1feb9fe2a3154df3aa6c6bdc0c060c697030",
         "Verified/c14m2_lighthouse.cfg": "3a6853960c4422dbe985718bac6912684fc0a9a2",
         "Server/c1m2_streets.cfg": "8f87b3856c165dc5a611b6eb05bdfcd596c63aca",
-        "Server/c1m4_atrium.cfg": "5da545e4c1bc5e203108d113300d6fc5382eea9c",
+        "Server/c1m4_atrium.cfg": "4f7f4e26226bbc8c8749bcdc3c874f8adcfac775",
         "Server/c6m1_riverbank.cfg": "5ad217bb12849dcb2c618ad19aa5b36212516760",
         "Server/c6m2_bedlam.cfg": "cab1628fa5c49bd59a029078843b997e2cab4aa3",
         "Server/c6m3_port.cfg": "fb4742e6cabd7bf9179419e989a904080a02f153",
@@ -140,7 +140,7 @@
         "NA/c14m1_junkyard.cfg": "84ab38d74c86e754bece9631f3bc9e88c5083bc6",
         "NA/c14m2_lighthouse.cfg": "92c4132d826c99070f1d2fd243f3d4f25274803e",
         "EU/c1m2_streets.cfg": "ea15865f9e37259b253f0499b93defa54a3c28d0",
-        "EU/c1m4_atrium.cfg": "2fc6259d45817a28e2f4425fd97b235906e24783",
+        "EU/c1m4_atrium.cfg": "d5a98766eb8ee6b8166f8e03e56fdc034c27fb3b",
         "EU/c6m1_riverbank.cfg": "fefd672e44b9deb37b90d68983ab368dba1a737d",
         "EU/c6m2_bedlam.cfg": "dd9dae3c2a10b37385a84e60a5f5a1713605d7d0",
         "EU/c6m3_port.cfg": "9f06c218eb630572bdd901f6a76e53474ce47555",
