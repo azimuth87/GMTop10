@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "f539bf8fc438de1b4e5b1745340b68b3da50d9dc",
+    "version": "1a3ffff1d5d2999f32d89243c0f0b32231151cf7",
     "boards": [
         "Verified",
         "Server",
@@ -207,7 +207,7 @@
         "SA/c8m2_subway.cfg": "0c6af8a1b13ecb8acf26830d6bb82233e8c8064a",
         "SA/c8m3_sewers.cfg": "c97e73223a7c296fc1280ab2cbcae3b3234f0716",
         "SA/c8m4_interior.cfg": "5517274e2a41679e0c0d7a4bda6a34c735faa663",
-        "SA/c8m5_rooftop.cfg": "6cc3e33e54306f9476acdf1fc5e24fa3a8b1157a",
+        "SA/c8m5_rooftop.cfg": "a8d32c8e7ee6fb4278ae02592b211bc8ea99f58f",
         "SA/c9m1_alleys.cfg": "df0d2842d0fc619484de8fc6cde7d6d2785670b3",
         "SA/c9m2_lots.cfg": "cb7f660328041d3a2d945a602d7e207344779e16",
         "SA/c10m2_drainage.cfg": "fa87fa1a183b094663a0567a38f84fc1c6237b77",
