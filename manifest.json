@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "d5731b713f1e6640683c961c001f5d253ab0f325",
+    "version": "f539bf8fc438de1b4e5b1745340b68b3da50d9dc",
     "boards": [
         "Verified",
         "Server",
@@ -118,7 +118,7 @@
         "NA/c7m1_docks.cfg": "d530aa080c50d6f1409c14e4b7833e2d3b930366",
         "NA/c7m2_barge.cfg": "d17926cffdc77c584fc221cde5a98adb20e5b668",
         "NA/c7m3_port.cfg": "aad4dda4c4ffd37ced366ef4444f1c68ee6e6102",
-        "NA/c8m2_subway.cfg": "52640504668c6ffdf8554e26945714f5be54f9c6",
+        "NA/c8m2_subway.cfg": "ce0338b1fe3c93ae0d8ff8c8aee6ee5167826e62",
         "NA/c8m3_sewers.cfg": "ba45dedb78be3483238518129f23761218199417",
         "NA/c8m4_interior.cfg": "d1d99081c2cc9d8507c9e3116fd94b2fa057c8d0",
         "NA/c8m5_rooftop.cfg": "a3fb7e9ace25eab0a89dd4ebe01fddd19670a0aa",
@@ -133,7 +133,7 @@
         "NA/c11m4_terminal.cfg": "a3408c9907446c5f1185d3559677ea65acb444cc",
         "NA/c11m5_runway.cfg": "06ecee458a69a6111333b0662dc331153faddca3",
         "NA/c12m2_traintunnel.cfg": "2f6dc730c5b2792bbfeba38a299d21383f7df2d0",
-        "NA/c12m3_bridge.cfg": "5f2318b5db337376cc7d29b9f387445df286a186",
+        "NA/c12m3_bridge.cfg": "a3418a6e0eec92665a82de9b578bf83ddc81cd31",
         "NA/c12m5_cornfield.cfg": "590fcc2ddba68987c003c01ae9eec300b3e5e43d",
         "NA/c13m3_memorialbridge.cfg": "c905e2b69306b43ce37ecd5fa32af5a18837a63f",
         "NA/c13m4_cutthroatcreek.cfg": "bd447cc98f2cfa9ee2ffb47bd3939e6429e16762",
