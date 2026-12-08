@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "fa1d2d1d6a341efc8fb44a4929adaf2f1c331aab",
+    "version": "d718507c0c0f9e623d911750d23e66b8813af04a",
     "boards": [
         "Verified",
         "Server",
@@ -154,7 +154,7 @@
         "EU/c4m2_sugarmill_a.cfg": "d0729aa6d711c1b5cce88cf34b26e9d446682026",
         "EU/c4m3_sugarmill_b.cfg": "1eaf81f930641f0dcf0c2018600bb492ab6bd87e",
         "EU/c5m1_waterfront.cfg": "af57b5982e8e4015d240c13561d107db0fb9f9e9",
-        "EU/c5m2_park.cfg": "b30b9458b50c3296bacaf1b641459ba0b7c5723e",
+        "EU/c5m2_park.cfg": "b54a703f3b606f6a87f5748107c421a2983482a0",
         "EU/c5m3_cemetery.cfg": "5c3e045d52410ea2608433d0358f4c0a883b2d99",
         "EU/c5m4_quarter.cfg": "6310a1e8b895f056fc7c1a08465eb24efb981dd6",
         "EU/c5m5_bridge.cfg": "1511ce790b64656eed0ae8240df7d1839164e76b",
