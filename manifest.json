@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "be25453e85e9cf80b9cb10daf55d5688c21876da",
+    "version": "6a273c755d96fad493a3a8ad2f4d65de0e9fb2a9",
     "boards": [
         "Verified",
         "Server",
@@ -105,7 +105,7 @@
         "NA/c2m4_barns.cfg": "533e7d5404f1723367d79327788e22a2703cf64c",
         "NA/c2m5_concert.cfg": "4099afc6259c952c03f743dbd2fed6664c7f2147",
         "NA/c3m1_plankcountry.cfg": "bd429b35d2c83e989fd801208107db332882f35d",
-        "NA/c3m3_shantytown.cfg": "0887d9261c82416f30a4bece6035e0ac724bc5ff",
+        "NA/c3m3_shantytown.cfg": "04c9a9b7fd7b976de45c904a1dfa270e1dfaf810",
         "NA/c3m4_plantation.cfg": "a26fdc45bc40a8ea24980c5e7dd0acfb3c310ae8",
         "NA/c4m1_milltown_a.cfg": "e7fe0b16348fd29ac22ca5218990b193bdce1f83",
         "NA/c4m2_sugarmill_a.cfg": "3b0d02525b73a2dbcc16ac1299524e7742e14f93",
