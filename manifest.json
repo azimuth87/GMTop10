@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "34d84fa10aff34441d85a2a6f8dc2b5b5eaaa1d9",
+    "version": "a77ea47e55cbea7730fe20eb4ee1d15dfe965e6f",
     "boards": [
         "Verified",
         "Server",
@@ -126,7 +126,7 @@
         "NA/c9m2_lots.cfg": "029b80de7832cd12421d7b3a9671bffaa7d3a0d9",
         "NA/c10m2_drainage.cfg": "5e205fc3201da18a4471e132b99bcbe901e35f68",
         "NA/c10m3_ranchhouse.cfg": "7bfbb5f9111489caf35e030e30e7ba0c6734118f",
-        "NA/c10m4_mainstreet.cfg": "85b455f5c90556d1a68c9f1efe10ec8afe2bf4e1",
+        "NA/c10m4_mainstreet.cfg": "bef1cd8bc64c01d800851b4ecee0f7b2e54a6e07",
         "NA/c10m5_houseboat.cfg": "e581a45207b7d9a2adfe19385df6971e61cdfb6e",
         "NA/c11m2_offices.cfg": "1fd496613be60238c54a16e8c5e6cd2e04d444ce",
         "NA/c11m3_garage.cfg": "ad92904f4bb1da1494f7147c49dd05bad62004f8",
