@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "6a273c755d96fad493a3a8ad2f4d65de0e9fb2a9",
+    "version": "17c04897de378d907f1cfacdb16d59e14133a64d",
     "boards": [
         "Verified",
         "Server",
@@ -84,7 +84,7 @@
         "Server/c10m2_drainage.cfg": "a4a4bb335ebc1c1299e778d495b076faa8de2d00",
         "Server/c10m3_ranchhouse.cfg": "0e019ac7fa25f61c9d414d92296269c1180b0720",
         "Server/c10m4_mainstreet.cfg": "42d74cf62b3d9b1b690adffecf65f4a3ca390917",
-        "Server/c10m5_houseboat.cfg": "bfc97fa69328aec2a615184d5c49f016868d1f6c",
+        "Server/c10m5_houseboat.cfg": "94afd7cd1a2d882e370967ca58ccab47dcdfcc3c",
         "Server/c11m2_offices.cfg": "1eb23143a6c58793f628a11c2c347c38a34b245b",
         "Server/c11m3_garage.cfg": "05c2619dcf7819b6d71b5614a4e1f00271b3f1a9",
         "Server/c11m4_terminal.cfg": "76b7ae2464b220ffb5edd19347746142c2127c16",
@@ -127,7 +127,7 @@
         "NA/c10m2_drainage.cfg": "34203a3d8e53fbc6ec69cdadd3a255cf92560361",
         "NA/c10m3_ranchhouse.cfg": "d0c105ac764a52e6d3af26d0775da6eaf0c7e535",
         "NA/c10m4_mainstreet.cfg": "85b455f5c90556d1a68c9f1efe10ec8afe2bf4e1",
-        "NA/c10m5_houseboat.cfg": "41201ac9c4920685990bb57827e3751cbe8f5341",
+        "NA/c10m5_houseboat.cfg": "e581a45207b7d9a2adfe19385df6971e61cdfb6e",
         "NA/c11m2_offices.cfg": "1fd496613be60238c54a16e8c5e6cd2e04d444ce",
         "NA/c11m3_garage.cfg": "ad92904f4bb1da1494f7147c49dd05bad62004f8",
         "NA/c11m4_terminal.cfg": "a3408c9907446c5f1185d3559677ea65acb444cc",
