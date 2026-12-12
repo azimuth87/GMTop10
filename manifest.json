@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "0d6a50000828b70757eb9fe7d1eb1215521c7c80",
+    "version": "d3ef33dc856d755c68dc248831ebb955980d2424",
     "boards": [
         "Verified",
         "Server",
@@ -67,7 +67,7 @@
         "Server/c4m1_milltown_a.cfg": "b75d59865d1e8f658995b1e28e592c2ed9f8207b",
         "Server/c4m2_sugarmill_a.cfg": "28e511dc5b44eba6fd7831b94c86321db6e570c9",
         "Server/c4m3_sugarmill_b.cfg": "b8870b168fef22ec0dd1f0b292f89bfd1b9e0f76",
-        "Server/c5m1_waterfront.cfg": "bc12b66ce9c63fc0624ed102c118b35a174c37b6",
+        "Server/c5m1_waterfront.cfg": "bd6d739301a8deb3dd793098a6156bdcadcecad5",
         "Server/c5m2_park.cfg": "6cd2b223f25696dfc75abf014638f36a77c0e9ba",
         "Server/c5m3_cemetery.cfg": "718f2a716fe09c518354219bf7a8c4345c2a0289",
         "Server/c5m4_quarter.cfg": "8ff8e082cbb2eda454041b24ca7193691e6de3fb",
@@ -110,7 +110,7 @@
         "NA/c4m1_milltown_a.cfg": "07de96126474fd58c28d8c77401ee90fe2f91fbe",
         "NA/c4m2_sugarmill_a.cfg": "2c1dbd15b46f7ee296bb450c6571a6ee4dcd98eb",
         "NA/c4m3_sugarmill_b.cfg": "89ffa8e58996721d6a15161134f35def3272ffd4",
-        "NA/c5m1_waterfront.cfg": "9dcb969e4d8954956a9f271405aa952f91dd7743",
+        "NA/c5m1_waterfront.cfg": "184beeae3eba4ad8b733fbb23ae19256b5cacaf8",
         "NA/c5m2_park.cfg": "8ce693292d57f36ceabd19fd5f96338dd36b84ad",
         "NA/c5m3_cemetery.cfg": "c0b2bdf376c8997bcab4e1dca65d417b37e95899",
         "NA/c5m4_quarter.cfg": "abfb961dbfbaa7c780965a72a1cde2f960eeaa8c",
