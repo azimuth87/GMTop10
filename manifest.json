@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "3ba7f500150dcff0c8429c253c945528c8735dfe",
+    "version": "411164eded6f64ae4c22364f8ff090023a783aa2",
     "boards": [
         "Verified",
         "Server",
@@ -255,7 +255,7 @@
         "Asia_Oceania/c9m2_lots.cfg": "53c5ebf4b2fb8fdc899a69b157acfaa702a07a60",
         "Asia_Oceania/c10m2_drainage.cfg": "19b15dfd23f3ae09e6c1d432a85f387cfdde3f82",
         "Asia_Oceania/c10m3_ranchhouse.cfg": "2797a16565558286e6eaabb11a103f2319e2dd81",
-        "Asia_Oceania/c10m4_mainstreet.cfg": "6197b3308e86755415a7bdeb4a9d82be78b7ce42",
+        "Asia_Oceania/c10m4_mainstreet.cfg": "c85302d60298cb6d41515d157a09ed4eac8a9ff9",
         "Asia_Oceania/c10m5_houseboat.cfg": "28a0de04cf4cba8f0497bc79f627ae7d2656820e",
         "Asia_Oceania/c11m2_offices.cfg": "68a356c4ff89b054c8707361e89a8f15c3de1960",
         "Asia_Oceania/c11m3_garage.cfg": "70caa8aecea1e2efb1ce9be8bf021adc8d1d1aac",
