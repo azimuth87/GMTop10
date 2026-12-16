@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "c2890803bb445ebf7ab6baf874ba44e79996f19c",
+    "version": "2870938473a743f75c32c77e5b1ec8d3cbcd7c22",
     "boards": [
         "Verified",
         "Server",
@@ -134,7 +134,7 @@
         "NA/c11m5_runway.cfg": "06ecee458a69a6111333b0662dc331153faddca3",
         "NA/c12m2_traintunnel.cfg": "2f6dc730c5b2792bbfeba38a299d21383f7df2d0",
         "NA/c12m3_bridge.cfg": "9ac432ba9e7262ce5150a5bb0cee6ee9ebd0372f",
-        "NA/c12m5_cornfield.cfg": "590fcc2ddba68987c003c01ae9eec300b3e5e43d",
+        "NA/c12m5_cornfield.cfg": "288bf119e71187b974d3d61970b6186ec8b1258c",
         "NA/c13m3_memorialbridge.cfg": "abf16a3effce4ee3277274cdbd8635747687c588",
         "NA/c13m4_cutthroatcreek.cfg": "db6146a5f40576a44674209cef62afbc8d54cd2b",
         "NA/c14m1_junkyard.cfg": "84ab38d74c86e754bece9631f3bc9e88c5083bc6",
