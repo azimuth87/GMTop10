@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "f297993a72dd61f01b8b7a8d3c92cb805de84c06",
+    "version": "c85a0bc4926e52bbcaedc777c3e09c55ccc6bc21",
     "boards": [
         "Verified",
         "Server",
@@ -90,7 +90,7 @@
         "Server/c11m4_terminal.cfg": "14d75d904975e588f16b4b033ac72cf2cadf2ce1",
         "Server/c11m5_runway.cfg": "d0088ea2a7bed89b3c91226cf7aea8787c7cd812",
         "Server/c12m2_traintunnel.cfg": "5f381438c8f45b7250c45a24ac86a73df7d41d30",
-        "Server/c12m3_bridge.cfg": "7c71be73541aa5b8d7f467b107c4dd36ac099a52",
+        "Server/c12m3_bridge.cfg": "5b835ec131d486853316acd7730f2a12627e8b2c",
         "Server/c12m5_cornfield.cfg": "80ed6abf52fc15e5d7dc946f34d7cbeafb401401",
         "Server/c13m3_memorialbridge.cfg": "37f79c66fbbc22fe2c1e245cb93e51d4cab85ce4",
         "Server/c13m4_cutthroatcreek.cfg": "50fdf9dfdcb6b9a8a53b775f8ed92e2479c68f3f",
@@ -133,7 +133,7 @@
         "NA/c11m4_terminal.cfg": "a3408c9907446c5f1185d3559677ea65acb444cc",
         "NA/c11m5_runway.cfg": "7f0089e632b4891de0d5b6174ddf0ce6111248be",
         "NA/c12m2_traintunnel.cfg": "2f6dc730c5b2792bbfeba38a299d21383f7df2d0",
-        "NA/c12m3_bridge.cfg": "9ac432ba9e7262ce5150a5bb0cee6ee9ebd0372f",
+        "NA/c12m3_bridge.cfg": "1a2a1695d0e6af085d3b1f52a4d76ee9517f7d64",
         "NA/c12m5_cornfield.cfg": "2fbf2cf017add8e5cec1f610317972fc22f94201",
         "NA/c13m3_memorialbridge.cfg": "abf16a3effce4ee3277274cdbd8635747687c588",
         "NA/c13m4_cutthroatcreek.cfg": "db6146a5f40576a44674209cef62afbc8d54cd2b",
