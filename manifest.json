@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "09091ec5c9bd9a355b876a2aeeb441e6fb7a6607",
+    "version": "46bca296d157a2819b07979792f651a3ed3b9cec",
     "boards": [
         "Verified",
         "Server",
@@ -165,7 +165,7 @@
         "EU/c8m3_sewers.cfg": "002218a674f0cd8cf17961c954e95a9e0d42b4df",
         "EU/c8m4_interior.cfg": "767015b6805d06c247138d7f8b8063efca92b80e",
         "EU/c8m5_rooftop.cfg": "77afaee116dad7e5e4d4723993541fc3d05839fe",
-        "EU/c9m1_alleys.cfg": "a80086f43deb0a166fccc3a4548c4b4d32cf8980",
+        "EU/c9m1_alleys.cfg": "d81f98579c2787d07c166384057fd634960dfffc",
         "EU/c9m2_lots.cfg": "f7c094fbe183350b13e813fe548ac6dfd12e56ef",
         "EU/c10m2_drainage.cfg": "b450782e0cc2c42fda1333357471e29c706b7fc4",
         "EU/c10m3_ranchhouse.cfg": "09ce28afc1957b1583f74d2c8fedf9c5424fdc6a",
