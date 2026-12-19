@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "24ec4e47956f61714cb0dbe5939d5cd5161e887b",
+    "version": "90ff8cbf029959f2e41d59b19cc34e10c5c5b2a3",
     "boards": [
         "Verified",
         "Server",
@@ -141,7 +141,7 @@
         "NA/c14m2_lighthouse.cfg": "42053cc246d16f6066fd8c7214fe6f2d30271ff5",
         "EU/c1m2_streets.cfg": "ea15865f9e37259b253f0499b93defa54a3c28d0",
         "EU/c1m4_atrium.cfg": "e6d8514058dd5ff439931939f62413489c501ca5",
-        "EU/c6m1_riverbank.cfg": "f6c9f43a36342774fe2bc0df62aaf493489da5b6",
+        "EU/c6m1_riverbank.cfg": "3628d096cd00b3b424294528b1ec028984fab7a7",
         "EU/c6m2_bedlam.cfg": "8868152ee3575940c485a2b5289d5a312d0c1806",
         "EU/c6m3_port.cfg": "265cff3e060c4e5abd99857c27483f8453338618",
         "EU/c2m1_highway.cfg": "fdbb1274a73f75afc2cf0dc522f8890a1da5ec9f",
@@ -235,7 +235,7 @@
         "Asia_Oceania/c2m5_concert.cfg": "61062682648f2feba92c66c6e8a058f609660865",
         "Asia_Oceania/c3m1_plankcountry.cfg": "226e67736747ac80a95658364496134788eda166",
         "Asia_Oceania/c3m3_shantytown.cfg": "7a3e8b364bfa3cc5055cf4c9df899a39f6c69ad6",
-        "Asia_Oceania/c3m4_plantation.cfg": "cc1bab17918bb9ed4eae4dc63e043646495683d1",
+        "Asia_Oceania/c3m4_plantation.cfg": "e24a57f551a96bf98cc1efe9ef078b29c7e6fd67",
         "Asia_Oceania/c4m1_milltown_a.cfg": "34c78b77e137bd7ecdf80f1edd51cc90f9c1ec22",
         "Asia_Oceania/c4m2_sugarmill_a.cfg": "3b3027fc94e943e3b74badd30dd92381fd1caae1",
         "Asia_Oceania/c4m3_sugarmill_b.cfg": "550087af9131e57f051d66419ddfdffda5b4d4f4",
