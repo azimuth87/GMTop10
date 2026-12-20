@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "df86e451a417a6f834dbff7f2fa81b5d5e46b913",
+    "version": "1c138a65e109f2f31082c070c07b2e38e7dbfbe2",
     "boards": [
         "Verified",
         "Server",
@@ -222,7 +222,7 @@
         "SA/c12m3_bridge.cfg": "e8e49ef0066534c63ca4d651fcb0d4c86defcd11",
         "SA/c12m5_cornfield.cfg": "9433c6bf8b4c82a66656ed583c3e5d5882628ece",
         "SA/c13m3_memorialbridge.cfg": "1916dc95d18572399f5dbe0a7cce5dd80f2009db",
-        "SA/c13m4_cutthroatcreek.cfg": "53e16974ca69761012733282fd2de3dcea6bba43",
+        "SA/c13m4_cutthroatcreek.cfg": "89063dc61de01f9f462480baba7fb43279131fd2",
         "SA/c14m1_junkyard.cfg": "2a195b0a38b0a1b76a598ca245a2772bf30bf7f0",
         "SA/c14m2_lighthouse.cfg": "45034cebac2c23f4738fb6ce4155f9affb26507a",
         "Asia_Oceania/c1m2_streets.cfg": "e6629389b6c70aa25bc06caed7d5ddf3fd6d01fd",
