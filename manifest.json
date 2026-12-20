@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "c9606e6e6ec0e5e07811fa6f74a23bbf204f0d4e",
+    "version": "df86e451a417a6f834dbff7f2fa81b5d5e46b913",
     "boards": [
         "Verified",
         "Server",
@@ -216,7 +216,7 @@
         "SA/c10m5_houseboat.cfg": "c2c21c182962ca1d7c22683aecad90d798034728",
         "SA/c11m2_offices.cfg": "f1e4f2e8495d0abe460aca154a5ed90f1b807650",
         "SA/c11m3_garage.cfg": "894c49ae6591a5ddef7173ade89612c6b8e49057",
-        "SA/c11m4_terminal.cfg": "fa1410d2a157fcb97ace1952755027d8707abde8",
+        "SA/c11m4_terminal.cfg": "248df3e985b52d189191e94424c99bf758c8a258",
         "SA/c11m5_runway.cfg": "1723a9dbbc010a80184226ba0790b9be9852fdb1",
         "SA/c12m2_traintunnel.cfg": "9aba8145809242523945d9436083ddb608292017",
         "SA/c12m3_bridge.cfg": "e8e49ef0066534c63ca4d651fcb0d4c86defcd11",
