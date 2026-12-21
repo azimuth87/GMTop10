@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "b281aee9572c31573ccedbb5dd64e24b3d22506a",
+    "version": "252274ebf0ca3483a4644ac6b4debefc1d6d4330",
     "boards": [
         "Verified",
         "Server",
@@ -80,7 +80,7 @@
         "Server/c8m4_interior.cfg": "88ec794092b86acba710bf2a6aa6948193244693",
         "Server/c8m5_rooftop.cfg": "66ee609932c9e76a2bbfd519a9507e76ce2f6cb2",
         "Server/c9m1_alleys.cfg": "25a65da64f62bf206e3bbf8553c35f1119b95b22",
-        "Server/c9m2_lots.cfg": "58b667f79d7eeffa27e597bb0bf950814f28f5d6",
+        "Server/c9m2_lots.cfg": "d0d14f05dbd0bd4bee7e7270421c61aa4ac0394f",
         "Server/c10m2_drainage.cfg": "e85dc1425c86dc7d6344dd46efa0e30c5873996d",
         "Server/c10m3_ranchhouse.cfg": "67edf010fcf123cdcd65754947240fed6e260538",
         "Server/c10m4_mainstreet.cfg": "e6c85b0cd2585f2e7c5019e4c940e3f2cd5281f5",
@@ -123,7 +123,7 @@
         "NA/c8m4_interior.cfg": "79933b01e609af90cd54d1f7b6e804de588729d1",
         "NA/c8m5_rooftop.cfg": "608fa0ff1b914a2df25eeef4affc759f3b12e388",
         "NA/c9m1_alleys.cfg": "d0cd6860cc2d725e53889f7b9bbd9d784192c4cc",
-        "NA/c9m2_lots.cfg": "eac9ed2172d6526052517816d60a1ef384c6d89b",
+        "NA/c9m2_lots.cfg": "cd796cbe512c6854c167e92404c118e65ff7caea",
         "NA/c10m2_drainage.cfg": "5e205fc3201da18a4471e132b99bcbe901e35f68",
         "NA/c10m3_ranchhouse.cfg": "7bfbb5f9111489caf35e030e30e7ba0c6734118f",
         "NA/c10m4_mainstreet.cfg": "bef1cd8bc64c01d800851b4ecee0f7b2e54a6e07",
@@ -183,7 +183,7 @@
         "EU/c14m1_junkyard.cfg": "72b54d7b14246c7b796f908e35d310aa859442aa",
         "EU/c14m2_lighthouse.cfg": "5b8e9fa28d7868ed75160992f7155846a47e96fd",
         "SA/c1m2_streets.cfg": "66a4718b21353449b37a2588a021c389abc88d83",
-        "SA/c1m4_atrium.cfg": "e1e317b45f9b3ac805fb1310c933b8bc1e8cb257",
+        "SA/c1m4_atrium.cfg": "353d4326f6c79ba221b14a9e383af365f3ec7f08",
         "SA/c6m1_riverbank.cfg": "7bb38d600028878862a7d39610d1a5238d7eda50",
         "SA/c6m2_bedlam.cfg": "905967c607e372e1f854857395958b71d2b87278",
         "SA/c6m3_port.cfg": "98e41ba99d96727d2d8239a12df1d650e40e8c10",
@@ -264,7 +264,7 @@
         "Asia_Oceania/c12m2_traintunnel.cfg": "104fc25eb18acd0fe83e55abc203071667e0e478",
         "Asia_Oceania/c12m3_bridge.cfg": "0cb943cd53cf21fcad9baf6028e306ff682cc406",
         "Asia_Oceania/c12m5_cornfield.cfg": "3cf8facc67882587f3c9afad891e61d05d344161",
-        "Asia_Oceania/c13m3_memorialbridge.cfg": "fd2c1157b881af6e6e23ec2ce0f584bbf0ef5943",
+        "Asia_Oceania/c13m3_memorialbridge.cfg": "22a3e0902444cccc439ac13f006c77e95539d740",
         "Asia_Oceania/c13m4_cutthroatcreek.cfg": "f73859975fd7b9ba74c479b63c61d7b3d417e540",
         "Asia_Oceania/c14m1_junkyard.cfg": "acb45b4f62c26034d6c0c9e98c0753ab8464a308",
         "Asia_Oceania/c14m2_lighthouse.cfg": "f6b00689457c851b2001a33503347903f9608238"
