@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "c110a0715cf6b2bb10be817485f6388910ca6be0",
+    "version": "068be8ec0018715b2f3964d89347f4a7232216a6",
     "boards": [
         "Verified",
         "Server",
@@ -199,7 +199,7 @@
         "SA/c5m1_waterfront.cfg": "859c6973ab5602c54953553fd0ecdba8320c6e0a",
         "SA/c5m2_park.cfg": "05f0071bc1d8c2469098b68739d4080cc0ec7ec1",
         "SA/c5m3_cemetery.cfg": "eadac66513f89896acb22f5786d12be84b317f1e",
-        "SA/c5m4_quarter.cfg": "99f7e839e655589da331a544e625a5de5c4af2bd",
+        "SA/c5m4_quarter.cfg": "1b35bee3cbcde0e23f4cbc1c7d4109ec602a38a8",
         "SA/c5m5_bridge.cfg": "d5d96d3687e2a22e7518598245f069e05fcf0773",
         "SA/c7m1_docks.cfg": "02ae475717fb8fe01994d525d3fb0cb9980b4398",
         "SA/c7m2_barge.cfg": "26ab6aa228f277f21a8873866a0f45929c84c72b",
