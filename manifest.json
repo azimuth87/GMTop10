@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "5dae17960116f1197819363e2241eb10016ed740",
+    "version": "3444c1e902eb126e1061ef5228f1482c4f85b33d",
     "boards": [
         "Verified",
         "Server",
@@ -248,13 +248,13 @@
         "Asia_Oceania/c7m2_barge.cfg": "1371ff05eab3810c3baaf3cf72a56b0256113013",
         "Asia_Oceania/c7m3_port.cfg": "d009d3af8aeaaf65d3a100e4c68f560161696199",
         "Asia_Oceania/c8m2_subway.cfg": "527a350201e6f18641583bd55edaf16de2fdf2a8",
-        "Asia_Oceania/c8m3_sewers.cfg": "b0e63b11a795f2bcc183bbc8dd7b70204e899e09",
+        "Asia_Oceania/c8m3_sewers.cfg": "6fa02af6953793f0215fac372319d36e87834a81",
         "Asia_Oceania/c8m4_interior.cfg": "20270ceed54517a59029ff93c444d6a5240b2159",
         "Asia_Oceania/c8m5_rooftop.cfg": "26312154a2e9037fcda83f07cd0e1d6e8be7a8f5",
         "Asia_Oceania/c9m1_alleys.cfg": "903f46691aa8612535ee169596ca73f10efb5860",
         "Asia_Oceania/c9m2_lots.cfg": "5e1c22a1d9846900d3e255443c89924e59274005",
         "Asia_Oceania/c10m2_drainage.cfg": "c1dbcf5fdf6adef343d9cd91b60be45a43076f28",
-        "Asia_Oceania/c10m3_ranchhouse.cfg": "0f00ec588df247973409f28acece534c667c71a3",
+        "Asia_Oceania/c10m3_ranchhouse.cfg": "9bef17015d595bb5633bc291eb41ea559d323d05",
         "Asia_Oceania/c10m4_mainstreet.cfg": "3bcdfb8e06f3e94ac4efca9f6568876016782367",
         "Asia_Oceania/c10m5_houseboat.cfg": "28a0de04cf4cba8f0497bc79f627ae7d2656820e",
         "Asia_Oceania/c11m2_offices.cfg": "11d1b8ad6648fcc76d008b1cb26ebf4039a5881b",
