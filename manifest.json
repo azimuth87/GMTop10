@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "3444c1e902eb126e1061ef5228f1482c4f85b33d",
+    "version": "c71d6fcb9ae1c2040b7fdc176ae3b494e9c18d52",
     "boards": [
         "Verified",
         "Server",
@@ -110,7 +110,7 @@
         "NA/c4m1_milltown_a.cfg": "07de96126474fd58c28d8c77401ee90fe2f91fbe",
         "NA/c4m2_sugarmill_a.cfg": "afc9b7142944b601e3325a265b379bf8b18fa45a",
         "NA/c4m3_sugarmill_b.cfg": "89ffa8e58996721d6a15161134f35def3272ffd4",
-        "NA/c5m1_waterfront.cfg": "91616185e394d0ea9177f2da99dcd8ef653d5e00",
+        "NA/c5m1_waterfront.cfg": "53698e948239d1d6e522834a05da025caefef39a",
         "NA/c5m2_park.cfg": "8ce693292d57f36ceabd19fd5f96338dd36b84ad",
         "NA/c5m3_cemetery.cfg": "c0b2bdf376c8997bcab4e1dca65d417b37e95899",
         "NA/c5m4_quarter.cfg": "abfb961dbfbaa7c780965a72a1cde2f960eeaa8c",
