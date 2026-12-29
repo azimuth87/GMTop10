@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "b8ad423a5d95f92a1a988f661e5daf49b38da028",
+    "version": "fc8f9240ddce25af3c1c54e57e63da4a6cfdfd43",
     "boards": [
         "Verified",
         "Server",
@@ -60,7 +60,7 @@
         "Server/c6m3_port.cfg": "fb4742e6cabd7bf9179419e989a904080a02f153",
         "Server/c2m1_highway.cfg": "fa92503503e5f49f02c0bee3153e08fc40a297e3",
         "Server/c2m4_barns.cfg": "9faafde8fd7186b26794aee6c8a9f6f334e19c8f",
-        "Server/c2m5_concert.cfg": "ba7419640f9691e9e98a14187628558bed2a4c03",
+        "Server/c2m5_concert.cfg": "acd8841726cbadd5d1cd6bba2efac2c59c5b5318",
         "Server/c3m1_plankcountry.cfg": "85c87e9647526142ed1cdc6a04dd930168dc2b95",
         "Server/c3m3_shantytown.cfg": "589972c0579c2c0961b50ff191d6e2ea8c423806",
         "Server/c3m4_plantation.cfg": "1a3123715943c356165e2f3ffa01cefae444add5",
@@ -103,7 +103,7 @@
         "NA/c6m3_port.cfg": "9cdd2f4e702dd0d8fb7743ddbc026415754c5423",
         "NA/c2m1_highway.cfg": "e9f8250445d0d6e379fb902342d6d974b6f35424",
         "NA/c2m4_barns.cfg": "533e7d5404f1723367d79327788e22a2703cf64c",
-        "NA/c2m5_concert.cfg": "0fa642262e211607a631cea93f9527b2bdca76b0",
+        "NA/c2m5_concert.cfg": "0c4eb76b2fe603bb7713e675d92d00e1bc4aed16",
         "NA/c3m1_plankcountry.cfg": "bd429b35d2c83e989fd801208107db332882f35d",
         "NA/c3m3_shantytown.cfg": "03af86016d9bfd041f7f26ff725786b7d7e315f1",
         "NA/c3m4_plantation.cfg": "69493cd118f70f27548d7f44afb59b4e0cc47c3e",
