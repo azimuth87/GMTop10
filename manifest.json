@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "97e9bad343d63acd5cb81f2fb5ae8e4df1686375",
+    "version": "21f16d31525e967ff6b42ca8021f7e4e0f02d50b",
     "boards": [
         "Verified",
         "Server",
@@ -95,7 +95,7 @@
         "Server/c13m3_memorialbridge.cfg": "37f79c66fbbc22fe2c1e245cb93e51d4cab85ce4",
         "Server/c13m4_cutthroatcreek.cfg": "1d6e16ce34a20d8f9089b4d2a33a681402a76f28",
         "Server/c14m1_junkyard.cfg": "a6f95e2a043aecdcaa68470f349e4b74ffb2ea52",
-        "Server/c14m2_lighthouse.cfg": "055f379db1c7cf3af5baf923cf330717988f9c5f",
+        "Server/c14m2_lighthouse.cfg": "162cba19b1377f4c8b04fdfca3a22bef924fbf06",
         "NA/c1m2_streets.cfg": "1f64321a3b7b0084d66677d494004c80b6794e03",
         "NA/c1m4_atrium.cfg": "de1cff1f4970044f04da094114a4cc3788d857a9",
         "NA/c6m1_riverbank.cfg": "d00e3b023ecabaa84616c15840e4953e5c83528d",
@@ -138,7 +138,7 @@
         "NA/c13m3_memorialbridge.cfg": "abf16a3effce4ee3277274cdbd8635747687c588",
         "NA/c13m4_cutthroatcreek.cfg": "a4245f89c1c9a699d5f7837f8513d999e6ed2188",
         "NA/c14m1_junkyard.cfg": "84ab38d74c86e754bece9631f3bc9e88c5083bc6",
-        "NA/c14m2_lighthouse.cfg": "42053cc246d16f6066fd8c7214fe6f2d30271ff5",
+        "NA/c14m2_lighthouse.cfg": "3a49912a81464881042297a5ff5e153132683c96",
         "EU/c1m2_streets.cfg": "ea15865f9e37259b253f0499b93defa54a3c28d0",
         "EU/c1m4_atrium.cfg": "6ad0f0dbe5bbaaf33364498750b68edbe0683b8f",
         "EU/c6m1_riverbank.cfg": "3628d096cd00b3b424294528b1ec028984fab7a7",
