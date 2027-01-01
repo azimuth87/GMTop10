@@ -1,6 +1,6 @@
 {
     "schema": 1,
-    "version": "e51b528f853fca2c58cf21af90e21ea96038dffb",
+    "version": "61d8e50aca7b0b2ab1dc1321dc81c32f48a2c8a1",
     "boards": [
         "Verified",
         "Server",
@@ -227,7 +227,7 @@
         "SA/c14m2_lighthouse.cfg": "45034cebac2c23f4738fb6ce4155f9affb26507a",
         "Asia_Oceania/c1m2_streets.cfg": "e6629389b6c70aa25bc06caed7d5ddf3fd6d01fd",
         "Asia_Oceania/c1m4_atrium.cfg": "28fbbb8a5d15e438928d572e5fc58148999120a9",
-        "Asia_Oceania/c6m1_riverbank.cfg": "cd84fd5e7e88e78f7224bf7b36767282e37fb961",
+        "Asia_Oceania/c6m1_riverbank.cfg": "9299fc87ffaece013a720034421c161af570e2de",
         "Asia_Oceania/c6m2_bedlam.cfg": "303fa1df9b4fb7015872f71e4bead27225547eb5",
         "Asia_Oceania/c6m3_port.cfg": "e825e5352bfeb998995ba0e8e5f1fe853f7309cb",
         "Asia_Oceania/c2m1_highway.cfg": "0393a271feae8e2702bbe01f4b2c8a1b572cce4b",
